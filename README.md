@@ -23,6 +23,12 @@ Welcome to the Coinbase Open Source MPC Library. This repository provides the es
 
 This cryptographic library is based on the MPC library used at Coinbase to protect cryptoassets, with modifications to make it suitable for public use. The library is designed as a general-purpose cryptographic library for securing cryptoasset keys, allowing developers to build their own applications. Coinbase has invested significantly in building a secure MPC library, and it is our hope that this library will help those interested in deploying MPC to do so easily and securely.
 
+### Fork overview
+
+This repository contains experimental components and utilities related to MPC (Multi-Party Computation).
+The code is primarily intended for research, prototyping, and internal experimentation. Some parts of the implementation may be incomplete or subject to change as designs evolve.
+This project is not guaranteed to be production-ready. Feedback, issues, and contributions that improve clarity and developer experience are welcome.
+
 ## Key Features
 
 - **Safety by Default:** Prioritizing safe cryptographic practices to minimize security errors.
